@@ -421,7 +421,7 @@ def build_epub(pages, nav, cover_bytes, card_files):
     tp = ('<div class="titlepage"><p class="t">%s</p><p class="s">%s</p><p class="a">%s</p>'
           '<p class="m">一本用 22 张大牌与 56 张小牌讲清塔罗的读本。<br/>'
           '牌面图：1909 年韦特塔罗，公有领域。<br/>'
-          '牌义参照 dodowo 朵朵窝手册与《其实你已经很塔罗了》《塔罗葵花宝典》《78 度的智慧》等参考书，正文为自撰讲解。<br/>'
+          '牌义参照《其实你已经很塔罗了》《塔罗葵花宝典》《78 度的智慧》三本经典，正文为自撰讲解。<br/>'
           '仅供个人学习 · 2026 年 12 月</p></div>'
           % (esc(BOOK_TITLE), esc(BOOK_SUB), esc(BOOK_AUTHOR)))
     files["text/titlepage.xhtml"] = xhtml("书名页", tp)
