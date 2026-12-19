@@ -1,0 +1,1250 @@
+[
+ {
+  "id": "major_00",
+  "page": 5,
+  "file": "04_内文P05.jpg",
+  "box": [
+   124,
+   110,
+   315,
+   389
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\00_major_00.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "major_01",
+  "page": 5,
+  "file": "04_内文P05.jpg",
+  "box": [
+   124,
+   818,
+   315,
+   1098
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\01_major_01.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "major_02",
+  "page": 6,
+  "file": "05_内文P06.jpg",
+  "box": [
+   127,
+   253,
+   318,
+   533
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\02_major_02.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "major_03",
+  "page": 6,
+  "file": "05_内文P06.jpg",
+  "box": [
+   127,
+   984,
+   318,
+   1264
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\03_major_03.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "major_04",
+  "page": 7,
+  "file": "06_内文P07.jpg",
+  "box": [
+   127,
+   539,
+   318,
+   818
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\04_major_04.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "major_05",
+  "page": 8,
+  "file": "07_内文P08.jpg",
+  "box": [
+   128,
+   110,
+   319,
+   390
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\05_major_05.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "major_06",
+  "page": 8,
+  "file": "07_内文P08.jpg",
+  "box": [
+   127,
+   815,
+   319,
+   1095
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\06_major_06.jpg",
+  "size": [
+   196,
+   284
+  ]
+ },
+ {
+  "id": "major_07",
+  "page": 9,
+  "file": "08_内文P09.jpg",
+  "box": [
+   128,
+   302,
+   319,
+   582
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\07_major_07.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "major_08",
+  "page": 9,
+  "file": "08_内文P09.jpg",
+  "box": [
+   128,
+   1016,
+   319,
+   1296
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\08_major_08.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "major_09",
+  "page": 10,
+  "file": "09_内文P10.jpg",
+  "box": [
+   128,
+   557,
+   319,
+   836
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\09_major_09.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "major_10",
+  "page": 11,
+  "file": "10_内文P11.jpg",
+  "box": [
+   128,
+   97,
+   319,
+   377
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\10_major_10.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "major_11",
+  "page": 11,
+  "file": "10_内文P11.jpg",
+  "box": [
+   128,
+   830,
+   318,
+   1109
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\11_major_11.jpg",
+  "size": [
+   194,
+   283
+  ]
+ },
+ {
+  "id": "major_12",
+  "page": 12,
+  "file": "11_内文P12.jpg",
+  "box": [
+   124,
+   282,
+   315,
+   562
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\12_major_12.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "major_13",
+  "page": 12,
+  "file": "11_内文P12.jpg",
+  "box": [
+   124,
+   980,
+   315,
+   1260
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\13_major_13.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "major_14",
+  "page": 13,
+  "file": "12_内文P13.jpg",
+  "box": [
+   128,
+   561,
+   319,
+   841
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\14_major_14.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "major_15",
+  "page": 14,
+  "file": "13_内文P14.jpg",
+  "box": [
+   128,
+   106,
+   319,
+   385
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\15_major_15.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "major_16",
+  "page": 14,
+  "file": "13_内文P14.jpg",
+  "box": [
+   128,
+   823,
+   319,
+   1102
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\16_major_16.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "major_17",
+  "page": 15,
+  "file": "14_内文P15.jpg",
+  "box": [
+   127,
+   294,
+   318,
+   574
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\17_major_17.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "major_18",
+  "page": 15,
+  "file": "14_内文P15.jpg",
+  "box": [
+   127,
+   1012,
+   318,
+   1291
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\18_major_18.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "major_19",
+  "page": 16,
+  "file": "15_内文P16.jpg",
+  "box": [
+   127,
+   523,
+   318,
+   803
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\19_major_19.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "major_20",
+  "page": 17,
+  "file": "16_内文P17.jpg",
+  "box": [
+   127,
+   106,
+   318,
+   386
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\20_major_20.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "major_21",
+  "page": 17,
+  "file": "16_内文P17.jpg",
+  "box": [
+   127,
+   827,
+   318,
+   1107
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\21_major_21.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "wands_ace",
+  "page": 18,
+  "file": "17_内文P18.jpg",
+  "box": [
+   127,
+   382,
+   318,
+   662
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\22_wands_ace.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "wands_02",
+  "page": 18,
+  "file": "17_内文P18.jpg",
+  "box": [
+   127,
+   866,
+   318,
+   1146
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\23_wands_02.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "wands_03",
+  "page": 19,
+  "file": "18_内文P19.jpg",
+  "box": [
+   127,
+   110,
+   318,
+   389
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\24_wands_03.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "wands_04",
+  "page": 19,
+  "file": "18_内文P19.jpg",
+  "box": [
+   127,
+   520,
+   318,
+   799
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\25_wands_04.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "wands_05",
+  "page": 19,
+  "file": "18_内文P19.jpg",
+  "box": [
+   126,
+   931,
+   317,
+   1210
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\26_wands_05.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "wands_06",
+  "page": 20,
+  "file": "19_内文P20.jpg",
+  "box": [
+   127,
+   106,
+   318,
+   385
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\27_wands_06.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "wands_07",
+  "page": 20,
+  "file": "19_内文P20.jpg",
+  "box": [
+   127,
+   492,
+   318,
+   772
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\28_wands_07.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "wands_08",
+  "page": 20,
+  "file": "19_内文P20.jpg",
+  "box": [
+   127,
+   919,
+   318,
+   1198
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\29_wands_08.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "wands_09",
+  "page": 21,
+  "file": "20_内文P21.jpg",
+  "box": [
+   127,
+   110,
+   318,
+   389
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\30_wands_09.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "wands_10",
+  "page": 21,
+  "file": "20_内文P21.jpg",
+  "box": [
+   127,
+   547,
+   318,
+   826
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\31_wands_10.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "wands_page",
+  "page": 21,
+  "file": "20_内文P21.jpg",
+  "box": [
+   127,
+   954,
+   318,
+   1233
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\32_wands_page.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "wands_knight",
+  "page": 22,
+  "file": "21_内文P22.jpg",
+  "box": [
+   68,
+   163,
+   372,
+   366
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\33_wands_knight.jpg",
+  "size": [
+   308,
+   207
+  ]
+ },
+ {
+  "id": "wands_queen",
+  "page": 22,
+  "file": "21_内文P22.jpg",
+  "box": [
+   128,
+   540,
+   316,
+   816
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\34_wands_queen.jpg",
+  "size": [
+   192,
+   280
+  ]
+ },
+ {
+  "id": "wands_king",
+  "page": 22,
+  "file": "21_内文P22.jpg",
+  "box": [
+   129,
+   960,
+   316,
+   1238
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\35_wands_king.jpg",
+  "size": [
+   191,
+   282
+  ]
+ },
+ {
+  "id": "cups_ace",
+  "page": 23,
+  "file": "22_内文P23.jpg",
+  "box": [
+   127,
+   117,
+   318,
+   396
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\36_cups_ace.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "cups_02",
+  "page": 23,
+  "file": "22_内文P23.jpg",
+  "box": [
+   127,
+   550,
+   318,
+   829
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\37_cups_02.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "cups_03",
+  "page": 23,
+  "file": "22_内文P23.jpg",
+  "box": [
+   127,
+   961,
+   318,
+   1241
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\38_cups_03.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "cups_04",
+  "page": 24,
+  "file": "23_内文P24.jpg",
+  "box": [
+   127,
+   117,
+   318,
+   396
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\39_cups_04.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "cups_05",
+  "page": 24,
+  "file": "23_内文P24.jpg",
+  "box": [
+   126,
+   538,
+   318,
+   818
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\40_cups_05.jpg",
+  "size": [
+   196,
+   284
+  ]
+ },
+ {
+  "id": "cups_06",
+  "page": 24,
+  "file": "23_内文P24.jpg",
+  "box": [
+   127,
+   962,
+   318,
+   1241
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\41_cups_06.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "cups_07",
+  "page": 25,
+  "file": "24_内文P25.jpg",
+  "box": [
+   127,
+   117,
+   318,
+   396
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\42_cups_07.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "cups_08",
+  "page": 25,
+  "file": "24_内文P25.jpg",
+  "box": [
+   126,
+   538,
+   318,
+   818
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\43_cups_08.jpg",
+  "size": [
+   196,
+   284
+  ]
+ },
+ {
+  "id": "cups_09",
+  "page": 25,
+  "file": "24_内文P25.jpg",
+  "box": [
+   126,
+   961,
+   318,
+   1241
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\44_cups_09.jpg",
+  "size": [
+   196,
+   284
+  ]
+ },
+ {
+  "id": "cups_10",
+  "page": 26,
+  "file": "25_内文P26.jpg",
+  "box": [
+   126,
+   116,
+   317,
+   396
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\45_cups_10.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "cups_page",
+  "page": 26,
+  "file": "25_内文P26.jpg",
+  "box": [
+   126,
+   538,
+   317,
+   818
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\46_cups_page.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "cups_knight",
+  "page": 26,
+  "file": "25_内文P26.jpg",
+  "box": [
+   126,
+   962,
+   317,
+   1241
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\47_cups_knight.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "cups_queen",
+  "page": 27,
+  "file": "26_内文P27.jpg",
+  "box": [
+   126,
+   116,
+   317,
+   396
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\48_cups_queen.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "cups_king",
+  "page": 27,
+  "file": "26_内文P27.jpg",
+  "box": [
+   126,
+   534,
+   317,
+   814
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\49_cups_king.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "swords_ace",
+  "page": 27,
+  "file": "26_内文P27.jpg",
+  "box": [
+   126,
+   962,
+   317,
+   1241
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\50_swords_ace.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "swords_02",
+  "page": 28,
+  "file": "27_内文P28.jpg",
+  "box": [
+   126,
+   116,
+   317,
+   396
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\51_swords_02.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "swords_03",
+  "page": 28,
+  "file": "27_内文P28.jpg",
+  "box": [
+   126,
+   522,
+   317,
+   801
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\52_swords_03.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "swords_04",
+  "page": 28,
+  "file": "27_内文P28.jpg",
+  "box": [
+   126,
+   961,
+   317,
+   1240
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\53_swords_04.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "swords_05",
+  "page": 29,
+  "file": "28_内文P29.jpg",
+  "box": [
+   126,
+   116,
+   318,
+   396
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\54_swords_05.jpg",
+  "size": [
+   196,
+   284
+  ]
+ },
+ {
+  "id": "swords_06",
+  "page": 29,
+  "file": "28_内文P29.jpg",
+  "box": [
+   126,
+   529,
+   317,
+   809
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\55_swords_06.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "swords_07",
+  "page": 29,
+  "file": "28_内文P29.jpg",
+  "box": [
+   126,
+   961,
+   317,
+   1240
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\56_swords_07.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "swords_08",
+  "page": 30,
+  "file": "29_内文P30.jpg",
+  "box": [
+   126,
+   116,
+   317,
+   396
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\57_swords_08.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "swords_09",
+  "page": 30,
+  "file": "29_内文P30.jpg",
+  "box": [
+   126,
+   525,
+   317,
+   804
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\58_swords_09.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "swords_10",
+  "page": 30,
+  "file": "29_内文P30.jpg",
+  "box": [
+   126,
+   960,
+   317,
+   1239
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\59_swords_10.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "swords_page",
+  "page": 31,
+  "file": "30_内文P31.jpg",
+  "box": [
+   126,
+   116,
+   317,
+   396
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\60_swords_page.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "swords_knight",
+  "page": 31,
+  "file": "30_内文P31.jpg",
+  "box": [
+   126,
+   541,
+   317,
+   820
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\61_swords_knight.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "swords_queen",
+  "page": 31,
+  "file": "30_内文P31.jpg",
+  "box": [
+   126,
+   960,
+   317,
+   1239
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\62_swords_queen.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "swords_king",
+  "page": 32,
+  "file": "31_内文P32.jpg",
+  "box": [
+   126,
+   116,
+   317,
+   395
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\63_swords_king.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "pentacles_ace",
+  "page": 32,
+  "file": "31_内文P32.jpg",
+  "box": [
+   126,
+   541,
+   317,
+   820
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\64_pentacles_ace.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "pentacles_02",
+  "page": 32,
+  "file": "31_内文P32.jpg",
+  "box": [
+   126,
+   960,
+   317,
+   1239
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\65_pentacles_02.jpg",
+  "size": [
+   195,
+   283
+  ]
+ },
+ {
+  "id": "pentacles_03",
+  "page": 33,
+  "file": "32_内文P33.jpg",
+  "box": [
+   126,
+   116,
+   316,
+   395
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\66_pentacles_03.jpg",
+  "size": [
+   194,
+   283
+  ]
+ },
+ {
+  "id": "pentacles_04",
+  "page": 33,
+  "file": "32_内文P33.jpg",
+  "box": [
+   126,
+   520,
+   316,
+   800
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\67_pentacles_04.jpg",
+  "size": [
+   194,
+   284
+  ]
+ },
+ {
+  "id": "pentacles_05",
+  "page": 33,
+  "file": "32_内文P33.jpg",
+  "box": [
+   126,
+   960,
+   316,
+   1239
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\68_pentacles_05.jpg",
+  "size": [
+   194,
+   283
+  ]
+ },
+ {
+  "id": "pentacles_06",
+  "page": 34,
+  "file": "33_内文P34.jpg",
+  "box": [
+   126,
+   116,
+   316,
+   395
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\69_pentacles_06.jpg",
+  "size": [
+   194,
+   283
+  ]
+ },
+ {
+  "id": "pentacles_07",
+  "page": 34,
+  "file": "33_内文P34.jpg",
+  "box": [
+   126,
+   560,
+   316,
+   839
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\70_pentacles_07.jpg",
+  "size": [
+   194,
+   283
+  ]
+ },
+ {
+  "id": "pentacles_08",
+  "page": 34,
+  "file": "33_内文P34.jpg",
+  "box": [
+   126,
+   960,
+   316,
+   1239
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\71_pentacles_08.jpg",
+  "size": [
+   194,
+   283
+  ]
+ },
+ {
+  "id": "pentacles_09",
+  "page": 35,
+  "file": "34_内文P35.jpg",
+  "box": [
+   126,
+   100,
+   316,
+   379
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\72_pentacles_09.jpg",
+  "size": [
+   194,
+   283
+  ]
+ },
+ {
+  "id": "pentacles_10",
+  "page": 35,
+  "file": "34_内文P35.jpg",
+  "box": [
+   126,
+   508,
+   316,
+   788
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\73_pentacles_10.jpg",
+  "size": [
+   194,
+   284
+  ]
+ },
+ {
+  "id": "pentacles_page",
+  "page": 35,
+  "file": "34_内文P35.jpg",
+  "box": [
+   126,
+   943,
+   317,
+   1223
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\74_pentacles_page.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "pentacles_knight",
+  "page": 36,
+  "file": "35_内文P36.jpg",
+  "box": [
+   125,
+   99,
+   316,
+   379
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\75_pentacles_knight.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "pentacles_queen",
+  "page": 36,
+  "file": "35_内文P36.jpg",
+  "box": [
+   125,
+   524,
+   316,
+   804
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\76_pentacles_queen.jpg",
+  "size": [
+   195,
+   284
+  ]
+ },
+ {
+  "id": "pentacles_king",
+  "page": 36,
+  "file": "35_内文P36.jpg",
+  "box": [
+   125,
+   944,
+   316,
+   1223
+  ],
+  "out": "D:\\塔罗牌\\塔罗牌数据库\\card_images\\77_pentacles_king.jpg",
+  "size": [
+   195,
+   283
+  ]
+ }
+]

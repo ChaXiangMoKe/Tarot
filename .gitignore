@@ -1,0 +1,17 @@
+# 会话与个人记忆（不上传）
+.workbuddy/
+
+# 临时 / 缓存 / 备份
+_tmp_pdf78/
+_download/
+_backup/
+__pycache__/
+*.pyc
+
+# 大体积可重建物（不在 git 里）
+塔罗牌数据库/models/
+塔罗牌数据库/_backup_polly图版_2026-12-18/
+Polly塔罗牌用户手册_图片版/
+
+# 对话/画布产物
+*.miora
